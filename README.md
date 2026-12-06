@@ -1,32 +1,133 @@
-<h1 align="center" ><div align=center><a href="https://www.gautamkrishnar.com/"><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"></a>, I'm Adam El-Gazoly</h1>
+<a href="https://www.linkedin.com/in/adham-elgazoly-075385190/">
+  <img src="assets/banner.svg" alt="Adham El-Gazoly — Full-Stack Developer. TypeScript, React / Next.js, Node.js. Open to full-stack & frontend roles. Cairo, Egypt · Remote." width="100%" />
+</a>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=comfortaa&color=016EEA&size=24&width=500&lines=Egyptian+Software+Engineer;Full-Stack+Developer+;Nice+to+meet+you...)](https://git.io/typing-svg)
+<p align="center">
+  <a href="https://www.linkedin.com/in/adham-elgazoly-075385190/"><img src="https://img.shields.io/badge/LinkedIn-050807?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM0RDM5OSI%2BPHBhdGggZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
+  <a href="mailto:elgazoly11@gmail.com"><img src="https://img.shields.io/badge/Email-050807?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email" /></a>
+  <a href="https://flowcv.com/resume/it1if5hd2e"><img src="https://img.shields.io/badge/Résumé-34D399?style=for-the-badge&logo=readdotcv&logoColor=022C22" alt="Résumé" /></a>
+</p>
 
-<img align="right" alt="GIF" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" width="500"/>
+<br />
 
-- 🏫I am a ***Full Stack developer* at Bright vision Technology**
+I'm a full-stack developer with **4+ years** of shipping production web apps in **TypeScript, React/Next.js and Node.js**. I build internal tools, storefronts, real-time apps and the APIs behind them, and I care about results you can measure: faster pages, better search rankings, fewer bugs.
 
-- 🤔 I’m currently open for **A Full time job opportunity**
+Right now I'm at **[Turn](https://turn.me)**, building the internal platform the company runs on and the Next.js storefronts its customers shop on.
 
+<br />
 
-  - <a href="https://flowcv.com/resume/it1if5hd2e" target="_blank">MY RESUME</a>
+<img src="assets/impact.svg" alt="4+ years shipping production apps · 30% faster Next.js storefront loads · 40% less time resolving bugs · 20% SEO gain on storefronts" width="100%" />
 
-## Connect with me
+<br />
 
-[<img align="left" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />](https://linkedin.com/in/adham-el-gazoly-075385190)
+## 💼 Experience
 
-[<img align="left" alt="Email" width="35px" src="https://user-images.githubusercontent.com/5141132/50740364-7ea80880-1217-11e9-8faf-2348e31beedd.png" />](mailto:elgazoly11@gmail.com)
+### Turn · Full-Stack Developer
+<sub>Jan 2025 – Present · Remote</sub>
 
- 
- <br>
+- Built **Turn Portal**, the internal workspace where operations, sales and HR track nearly all of their work, including a ticketing system with team chat, notifications, @mentions and drag-and-drop tasks.
+- Optimized the Next.js storefronts for **30% faster loads** and a **20% SEO gain**, and refactored legacy systems to cut bug-resolution time by **40%**.
+- Scaled infrastructure from individual states to **nationwide across the US** with Redis/CDN caching, queues and background jobs, autoscaling and monitoring.
+- Migrated the data stack to Convex + MongoDB, powering analytics in Metabase.
 
-## Languages and Tools
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.electronjs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/electron/electron-original.svg" alt="electron" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
----
+### Corporatica · Front-End Developer
+<sub>Jun 2024 – Jan 2025 · Remote</sub>
 
+- Rebuilt the website UI/UX: **25% faster** and a **15% higher conversion rate**.
+- Built an **AI data-analyst chatbot** that answers questions about uploaded data files with analysis and charts, reducing support workload by **35%**.
+- Added **text-to-image generation with AI editing**: select or paint the area to change and describe the edit.
 
- ![Snake animation](https://github.com/MahmoudMehisen/MahmoudMehisen/blob/output/github-contribution-grid-snake.svg)
-<br/>
+### Bright Vision Tech · Full-Stack Developer
+<sub>Jul 2021 – Jun 2024 · Giza, Egypt</sub>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=el-gazoly&show_icons=true&locale=en&layout=compact" alt="el-gazoly" /></p>
+- Built a **VR classroom** desktop app with live streaming, recording and real-time collaboration, increasing teacher efficiency by **30%**.
+- Moved the backend to GraphQL + AWS, scaling infrastructure by **40%**, with role-based access control for enterprise security.
 
+<br />
+
+## 🚀 Featured work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://turnportal.me/"><img src="assets/projects/turn-portal.webp" alt="Turn Portal" /></a>
+      <h3>Turn Portal</h3>
+      Turn's internal operations platform: tickets, forms, dashboards, CRM, events and hiring in one realtime app.
+      <br /><br />
+      <code>Next.js</code> <code>TypeScript</code> <code>Convex</code>
+      <br /><br />
+      <a href="https://turnportal.me/">turnportal.me ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://turnnow.me/"><img src="assets/projects/turn-turnnow.webp" alt="turnnow storefront" /></a>
+      <h3>turnnow</h3>
+      Headless Next.js codebase that runs Turn's Shopify stores on the Storefront API.
+      <br /><br />
+      <code>Next.js</code> <code>TypeScript</code> <code>Shopify</code>
+      <br /><br />
+      <a href="https://turnnow.me/">turnnow.me ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/projects/corporatica-ai-chat.webp" alt="Corporatica AI Data Analyst" />
+      <h3>AI Data Analyst · Corporatica</h3>
+      A ChatGPT-style assistant for data: upload a complex file or Excel workbook, ask questions in plain language, and get streamed answers, reasoning steps and charts back.
+      <br /><br />
+      <code>Next.js</code> <code>TypeScript</code> <code>Generative AI</code>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/projects/corporatica-ai-image.webp" alt="Corporatica AI Image Studio" />
+      <h3>AI Image Studio · Corporatica</h3>
+      Text-to-image generation with editing built in: mark what you want changed with select and paint tools, then describe the edit in words.
+      <br /><br />
+      <code>Next.js</code> <code>TypeScript</code> <code>Generative AI</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/EL-Gazoly/7-Teams-Fontend"><img src="assets/projects/vr-classroom.webp" alt="VR Classroom Suite" /></a>
+      <h3>VR Classroom Suite · Bright Vision Tech</h3>
+      Windows desktop app for running VR classrooms (headsets, students, courses, live sessions and results) in Arabic and English.
+      <br /><br />
+      <code>Electron</code> <code>React</code> <code>GraphQL</code> <code>Prisma</code>
+      <br /><br />
+      <a href="https://github.com/EL-Gazoly/7-Teams-Fontend">Frontend</a> · <a href="https://github.com/EL-Gazoly/7-Teams-Backend">Backend</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://jennessy.net/"><img src="assets/projects/jennessy.webp" alt="Jennessy" /></a>
+      <h3>Jennessy</h3>
+      Marketing site for a real-estate contact center, built to turn visitors into booked calls.
+      <br /><br />
+      <code>Next.js</code> <code>TypeScript</code> <code>Framer Motion</code>
+      <br /><br />
+      <a href="https://jennessy.net/">jennessy.net ↗</a> · <a href="https://github.com/EL-Gazoly/Jennessy-website">Code</a>
+    </td>
+  </tr>
+</table>
+
+<sub>More: <a href="https://turn.me">turn.me</a> · <a href="https://turnapparel.me">Turn Apparel</a> · <a href="https://corporatica.com">Corporatica</a> · <a href="https://github.com/EL-Gazoly/notion-clone">Gotion</a> · <a href="https://github.com/EL-Gazoly/FileFortress">File Fortress</a></sub>
+
+<br />
+
+## 🧰 Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,express,graphql,postgres,mongodb,prisma,redis,aws,docker,githubactions,vercel,jest,electron,figma&perline=9" alt="TypeScript, React, Next.js, Tailwind CSS, Node.js, Express, GraphQL, PostgreSQL, MongoDB, Prisma, Redis, AWS, Docker, GitHub Actions, Vercel, Jest, Electron, Figma" />
+</p>
+
+<p align="center"><sub>Also: Zustand · React Query · TanStack Table · Framer Motion · WebSockets · Convex · Metabase · Playwright · Sentry</sub></p>
+
+<br />
+
+## 🏆 Beyond the job
+
+- **19th in Egypt** at Google Hash Code 2021
+- Trained junior developers and led open-source workshops
+- **B.Sc. Computer Science**, Ain Shams University (2019 – 2023)
+
+<br />
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=EL-Gazoly&background=050807&border=1F2A26&stroke=1F2A26&ring=34D399&fire=34D399&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=34D399&sideLabels=9CA3AF&dates=6B7280&border_radius=24" alt="GitHub contribution streak" />
+</p>

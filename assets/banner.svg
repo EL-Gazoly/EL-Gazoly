@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="Adham El-Gazoly, Full-Stack Developer">
+  <title>Adham El-Gazoly — Full-Stack Developer</title>
+  <defs>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.05" stop-color="#ffffff"/>
+      <stop offset="0.45" stop-color="#d1fae5"/>
+      <stop offset="0.78" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.82" cy="0.35" r="0.5">
+      <stop offset="0" stop-color="#10b981" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.05" cy="1" r="0.55">
+      <stop offset="0" stop-color="#34d399" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.15"/>
+      <stop offset="0.6" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="gridMask"><rect width="1280" height="400" fill="url(#fade)"/></mask>
+    <clipPath id="card"><rect width="1280" height="400" rx="28"/></clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .spin { transform-origin: 1050px 200px; animation: spin 40s linear infinite; }
+      .spin-rev { transform-origin: 1050px 200px; animation: spin 28s linear infinite reverse; }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: 106px 323px; }
+      .rise { animation: rise 1s cubic-bezier(.16,1,.3,1) both; }
+      .d1 { animation-delay: .1s } .d2 { animation-delay: .25s } .d3 { animation-delay: .4s }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+      @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+      @media (prefers-reduced-motion: reduce) { .spin, .spin-rev, .pulse, .rise { animation: none; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="400" fill="#050807"/>
+    <rect width="1280" height="400" fill="url(#grid)" mask="url(#gridMask)"/>
+    <rect width="1280" height="400" fill="url(#glowA)"/>
+    <rect width="1280" height="400" fill="url(#glowB)"/>
+
+    <!-- Orbit motif, echoing the 3D scene on the portfolio -->
+    <circle cx="1050" cy="200" r="58" fill="#10b981" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.5"/>
+    <circle cx="1050" cy="200" r="22" fill="#34d399" fill-opacity="0.85"/>
+    <circle cx="1050" cy="200" r="34" fill="none" stroke="#6ee7b7" stroke-opacity="0.35"/>
+    <g class="spin">
+      <circle cx="1050" cy="200" r="112" fill="none" stroke="#34d399" stroke-opacity="0.35" stroke-dasharray="2 9"/>
+      <circle cx="1162" cy="200" r="6" fill="#6ee7b7"/>
+      <circle cx="938" cy="200" r="3.5" fill="#34d399" fill-opacity="0.7"/>
+    </g>
+    <g class="spin-rev">
+      <ellipse cx="1050" cy="200" rx="168" ry="168" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+      <circle cx="1050" cy="32" r="4.5" fill="#a7f3d0"/>
+      <rect x="1210" y="191" width="18" height="18" rx="3" fill="none" stroke="#34d399" stroke-opacity="0.6" transform="rotate(45 1219 200)"/>
+    </g>
+    <circle cx="1050" cy="200" r="230" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+
+    <!-- Copy -->
+    <g class="rise">
+      <rect x="80" y="104" width="28" height="1.5" fill="#34d399" fill-opacity="0.8"/>
+      <text x="120" y="110" class="mono" font-size="15" letter-spacing="4.5" fill="#34d399">FULL-STACK DEVELOPER</text>
+    </g>
+    <text x="76" y="200" class="sans rise d1" font-size="84" font-weight="800" letter-spacing="-3" fill="url(#name)">Adham El-Gazoly</text>
+    <text x="80" y="252" class="sans rise d2" font-size="25" fill="#d1d5db" fill-opacity="0.85">TypeScript  ·  React / Next.js  ·  Node.js</text>
+
+    <g class="rise d3">
+      <rect x="80" y="300" width="560" height="46" rx="23" fill="#10b981" fill-opacity="0.08" stroke="#34d399" stroke-opacity="0.35"/>
+      <circle class="pulse" cx="106" cy="323" r="5" fill="#34d399"/>
+      <circle cx="106" cy="323" r="10" fill="#34d399" fill-opacity="0.18"/>
+      <text x="124" y="329" class="sans" font-size="17" fill="#a7f3d0">Open to full-stack &amp; frontend roles</text>
+      <text x="420" y="329" class="mono" font-size="14" fill="#9ca3af">Cairo, Egypt · Remote</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="399" rx="27.5" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
+</svg>
