@@ -1,11 +1,12 @@
-<a href="https://www.linkedin.com/in/adham-elgazoly-075385190/">
+<a href="https://www.adhamelgazoly.com/">
   <img src="assets/banner.svg" alt="Adham El-Gazoly — Full-Stack Developer. TypeScript, React / Next.js, Node.js. Open to full-stack & frontend roles. Cairo, Egypt · Remote." width="100%" />
 </a>
 
 <p align="center">
+  <a href="https://www.adhamelgazoly.com/"><img src="https://img.shields.io/badge/Portfolio-34D399?style=for-the-badge&logo=googlechrome&logoColor=022C22" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/adham-elgazoly-075385190/"><img src="https://img.shields.io/badge/LinkedIn-050807?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM0RDM5OSI%2BPHBhdGggZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
   <a href="mailto:elgazoly11@gmail.com"><img src="https://img.shields.io/badge/Email-050807?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email" /></a>
-  <a href="https://flowcv.com/resume/it1if5hd2e"><img src="https://img.shields.io/badge/Résumé-34D399?style=for-the-badge&logo=readdotcv&logoColor=022C22" alt="Résumé" /></a>
+  <a href="https://drive.google.com/file/d/1o3jWABUtAbPiCtCQQmoIOcRUrHrMMllY/view"><img src="https://img.shields.io/badge/Résumé-050807?style=for-the-badge&logo=readdotcv&logoColor=34D399" alt="Résumé" /></a>
 </p>
 
 <br />
@@ -106,7 +107,7 @@ Right now I'm at **[Turn](https://turn.me)**, building the internal platform the
   </tr>
 </table>
 
-<sub>More: <a href="https://turn.me">turn.me</a> · <a href="https://turnapparel.me">Turn Apparel</a> · <a href="https://corporatica.com">Corporatica</a> · <a href="https://github.com/EL-Gazoly/notion-clone">Gotion</a> · <a href="https://github.com/EL-Gazoly/FileFortress">File Fortress</a></sub>
+<sub>See every project at <a href="https://www.adhamelgazoly.com/">adhamelgazoly.com</a> · More: <a href="https://turn.me">turn.me</a> · <a href="https://turnapparel.me">Turn Apparel</a> · <a href="https://corporatica.com">Corporatica</a> · <a href="https://github.com/EL-Gazoly/notion-clone">Gotion</a> · <a href="https://github.com/EL-Gazoly/FileFortress">File Fortress</a></sub>
 
 <br />
 
