@@ -17,7 +17,7 @@ Right now I'm at **[Turn](https://turn.me)**, building the internal platform the
 
 <br />
 
-<img src="assets/impact.svg" alt="4+ years shipping production apps · 30% faster Next.js storefront loads · 40% less time resolving bugs · 20% SEO gain on storefronts" width="100%" />
+<img src="assets/impact.svg" alt="4+ years shipping production apps · 30% faster Next.js storefront loads · 40% less time resolving bugs · 500+ orders a day after scaling nationwide" width="100%" />
 
 <br />
 
@@ -26,10 +26,11 @@ Right now I'm at **[Turn](https://turn.me)**, building the internal platform the
 ### Turn · Full-Stack Developer
 <sub>Jan 2025 – Present · Remote</sub>
 
-- Built **Turn Portal**, the internal workspace where operations, sales and HR track nearly all of their work, including a ticketing system with team chat, notifications, @mentions and drag-and-drop tasks.
-- Optimized the Next.js storefronts for **30% faster loads** and a **20% SEO gain**, and refactored legacy systems to cut bug-resolution time by **40%**.
-- Scaled infrastructure from individual states to **nationwide across the US** with Redis/CDN caching, queues and background jobs, autoscaling and monitoring.
-- Migrated the data stack to Convex + MongoDB, powering analytics in Metabase.
+- Built **Turn Portal**, the one place the company works, with sales, operations and HR: ticketing (team chat, @mentions, notifications, drag-and-drop boards), forms, dashboards, CRM, events and hiring in one realtime app. Shipped a no-code form builder for sales field reports and a dashboard builder that charts them.
+- Led the **piece-by-piece rewrite of the entire system onto Convex** (cheaper, realtime, familiar to the team), moving only the tables Metabase analyzes to MongoDB, and cut bug-resolution time by **40%**.
+- Optimized the Next.js storefronts for **30% faster loads** and a **20% SEO gain**, and built order tracking by order ID or email through the Shopify Admin API.
+- Scaled the stack from individual states to **nationwide across the US at 500+ orders a day**: Redis/CDN caching, queues and background jobs, autoscaling and Sentry monitoring.
+- Onboarded a junior developer and reviewed their code; they now work independently on the storefronts.
 
 ### Corporatica · Front-End Developer
 <sub>Jun 2024 – Jan 2025 · Remote</sub>
@@ -107,17 +108,62 @@ Right now I'm at **[Turn](https://turn.me)**, building the internal platform the
   </tr>
 </table>
 
-<sub>See every project at <a href="https://www.adhamelgazoly.com/">adhamelgazoly.com</a> · More: <a href="https://turn.me">turn.me</a> · <a href="https://turnapparel.me">Turn Apparel</a> · <a href="https://corporatica.com">Corporatica</a> · <a href="https://github.com/EL-Gazoly/notion-clone">Gotion</a> · <a href="https://github.com/EL-Gazoly/FileFortress">File Fortress</a></sub>
+### Built on my own
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/EL-Gazoly/hermes-kit"><img src="assets/projects/hermes-kit.webp" alt="Hermes Kit" /></a>
+      <h3>Hermes Kit</h3>
+      A multi-agent AI controller for my computer: one chat message becomes scoped work for specialist Claude Code subagents, each task on its own git branch, behind manual approvals, a deny list and an audit log.
+      <br /><br />
+      <code>Hermes Agent</code> <code>Claude Code</code> <code>Python</code>
+      <br /><br />
+      <a href="https://github.com/EL-Gazoly/hermes-kit">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://daftar-prestige-glow.lovable.app"><img src="assets/projects/daftar.webp" alt="Daftar" /></a>
+      <h3>Daftar</h3>
+      Multi-tenant inventory and POS platform for small multi-branch businesses that keeps working offline: about 215 endpoints and 57 data models, with offline sync and conflict resolution.
+      <br /><br />
+      <code>NestJS</code> <code>React</code> <code>PostgreSQL</code> <code>Redis</code> <code>Flutter</code>
+      <br /><br />
+      <a href="https://daftar-prestige-glow.lovable.app">Marketing site ↗</a> · <a href="https://daftar-swift-sync.lovable.app">Dashboard ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://moo-roan.vercel.app/"><img src="assets/projects/moo.webp" alt="MOO" /></a>
+      <h3>MOO</h3>
+      A social network with no usernames and hidden like counts, revealed once a year. Counts are masked in the backend so they never reach the browser early. Tested with Vitest and GitHub Actions CI.
+      <br /><br />
+      <code>Next.js</code> <code>Convex</code> <code>Clerk</code>
+      <br /><br />
+      <a href="https://moo-roan.vercel.app/">moo-roan.vercel.app ↗</a> · <a href="https://github.com/EL-Gazoly/MOO">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kiu-customer.vercel.app/"><img src="assets/projects/kiu.webp" alt="KIU" /></a>
+      <h3>KIU <sub>(freelance)</sub></h3>
+      QR tags on people, kids and pets open a public contact and medical profile. Arabic and English app with phone sign-in, row-level security and an admin API for bulk QR tags.
+      <br /><br />
+      <code>React</code> <code>Supabase</code> <code>Express</code>
+      <br /><br />
+      <a href="https://kiu-customer.vercel.app/">kiu-customer.vercel.app ↗</a>
+    </td>
+  </tr>
+</table>
+
+<sub>See every project at <a href="https://www.adhamelgazoly.com/">adhamelgazoly.com</a> · More: <a href="https://turn.me">turn.me</a> · <a href="https://turnapparel.me">Turn Apparel</a> · <a href="https://corporatica.com">Corporatica</a></sub>
 
 <br />
 
 ## 🧰 Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,express,graphql,postgres,mongodb,prisma,redis,aws,docker,githubactions,vercel,jest,electron,figma&perline=9" alt="TypeScript, React, Next.js, Tailwind CSS, Node.js, Express, GraphQL, PostgreSQL, MongoDB, Prisma, Redis, AWS, Docker, GitHub Actions, Vercel, Jest, Electron, Figma" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,express,nestjs,graphql,postgres,mongodb,prisma,redis,supabase,aws,docker,githubactions,vercel,flutter,python,electron&perline=10" alt="TypeScript, React, Next.js, Tailwind CSS, Node.js, Express, NestJS, GraphQL, PostgreSQL, MongoDB, Prisma, Redis, Supabase, AWS, Docker, GitHub Actions, Vercel, Flutter, Python, Electron" />
 </p>
 
-<p align="center"><sub>Also: Zustand · React Query · TanStack Table · Framer Motion · WebSockets · Convex · Metabase · Playwright · Sentry</sub></p>
+<p align="center"><sub>Also: Framer Motion · Convex · Metabase · Vitest · Sentry</sub></p>
 
 <br />
 
