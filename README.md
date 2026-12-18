@@ -1,5 +1,5 @@
 <a href="https://www.adhamelgazoly.com/">
-  <img src="assets/banner.svg" alt="Adham El-Gazoly — Senior Full-Stack Engineer. TypeScript, Next.js, Node.js, PostgreSQL, Shopify. Open to full-stack & frontend roles. Cairo, Egypt · Remote." width="100%" />
+  <img src="assets/banner.svg?v=2" alt="Adham El-Gazoly — Senior Full-Stack Engineer. TypeScript, Next.js, Node.js, PostgreSQL, Shopify. Open to full-stack & frontend roles. Cairo, Egypt · Remote." width="100%" />
 </a>
 
 <p align="center">
@@ -17,7 +17,7 @@ Right now I'm at **[Turn](https://turn.me)**, where I built Turn Portal, the int
 
 <br />
 
-<img src="assets/impact.svg" alt="5+ years shipping production web apps · 47K+ orders kept stable on turnnow.me · 60% fewer where-is-my-order tickets · 70 staff using Turn Portal" width="100%" />
+<img src="assets/impact.svg?v=2" alt="5+ years shipping production web apps · 47K+ orders kept stable on turnnow.me · 60% fewer where-is-my-order tickets · 70 staff using Turn Portal" width="100%" />
 
 <br />
 
