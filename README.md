@@ -1,5 +1,5 @@
 <a href="https://www.adhamelgazoly.com/">
-  <img src="assets/banner.svg" alt="Adham El-Gazoly — Full-Stack Developer. TypeScript, React / Next.js, Node.js. Open to full-stack & frontend roles. Cairo, Egypt · Remote." width="100%" />
+  <img src="assets/banner.svg" alt="Adham El-Gazoly — Senior Full-Stack Engineer. TypeScript, Next.js, Node.js, PostgreSQL, Shopify. Open to full-stack & frontend roles. Cairo, Egypt · Remote." width="100%" />
 </a>
 
 <p align="center">
@@ -11,39 +11,41 @@
 
 <br />
 
-I'm a full-stack developer with **4+ years** of shipping production web apps in **TypeScript, React/Next.js and Node.js**. I build internal tools, storefronts, real-time apps and the APIs behind them, and I care about results you can measure: faster pages, better search rankings, fewer bugs.
+I'm a **senior full-stack engineer** with **5 years** of shipping production web apps end to end, as the sole engineer or sole front-end engineer in my last three roles. My stack is **TypeScript, Next.js, Node.js, PostgreSQL and Shopify**, with AI in production. I work remotely with a US team: written specs, PR reviews, async across time zones.
 
-Right now I'm at **[Turn](https://turn.me)**, building the internal platform the company runs on and the Next.js storefronts its customers shop on.
+Right now I'm at **[Turn](https://turn.me)**, where I built Turn Portal, the internal app for sales, ops and HR, and keep the turnnow.me storefront stable at scale.
 
 <br />
 
-<img src="assets/impact.svg" alt="4+ years shipping production apps · 30% faster Next.js storefront loads · 40% less time resolving bugs · 500+ orders a day after scaling nationwide" width="100%" />
+<img src="assets/impact.svg" alt="5+ years shipping production web apps · 47K+ orders kept stable on turnnow.me · 60% fewer where-is-my-order tickets · 70 staff using Turn Portal" width="100%" />
 
 <br />
 
 ## 💼 Experience
 
-### Turn · Full-Stack Developer
-<sub>Jan 2025 – Present · Remote</sub>
+### Turn · Senior Full-Stack Engineer <sub>(sole engineer, Turn Portal)</sub>
+<sub>Jan 2025 – Present · Remote, US team</sub>
 
-- Built **Turn Portal**, the one place the company works, with sales, operations and HR: ticketing (team chat, @mentions, notifications, drag-and-drop boards), forms, dashboards, CRM, events and hiring in one realtime app. Shipped a no-code form builder for sales field reports and a dashboard builder that charts them.
-- Led the **piece-by-piece rewrite of the entire system onto Convex** (cheaper, realtime, familiar to the team), moving only the tables Metabase analyzes to MongoDB, and cut bug-resolution time by **40%**.
-- Optimized the Next.js storefronts for **30% faster loads** and a **20% SEO gain**, and built order tracking by order ID or email through the Shopify Admin API.
-- Scaled the stack from individual states to **nationwide across the US at 500+ orders a day**: Redis/CDN caching, queues and background jobs, autoscaling and Sentry monitoring.
-- Onboarded a junior developer and reviewed their code; they now work independently on the storefronts.
+- Migrated a **91-table production system to Convex with zero downtime**, cutting hosting from ~$220 to **$25/mo**.
+- Kept turnnow.me stable through **47K+ orders, $3.8M in sales** and a 300-order, $28K peak day (Redis, CDN).
+- Built **Turn Portal**, one internal app for sales, ops and HR: **70 staff, replacing 100 tools and spreadsheets**.
+- Built role-based access control (**20 roles, 170 routes**) and a no-code form and dashboard builder.
+- Made turn.me readable to crawlers and AI search: crawler check **198 passed / 127 failed → 354 / 0**.
+- turn.me draws **84K Google clicks and 1.28M impressions per 90 days** (Search Console).
+- Built Shopify order tracking that cut “where is my order” tickets by **60%**.
+- Set the architecture and roadmap; review every PR from one engineer.
 
-### Corporatica · Front-End Developer
-<sub>Jun 2024 – Jan 2025 · Remote</sub>
+### Corporatica · Front-End Engineer <sub>(sole front-end engineer)</sub>
+<sub>Jun 2024 – Jan 2025 · Remote, Dubai-based</sub>
 
-- Rebuilt the website UI/UX: **25% faster** and a **15% higher conversion rate**.
-- Built an **AI data-analyst chatbot** that answers questions about uploaded data files with analysis and charts, reducing support workload by **35%**.
-- Added **text-to-image generation with AI editing**: select or paint the area to change and describe the edit.
+- Built an **AI data-analyst chatbot** that streams answers and charts from uploaded spreadsheets.
+- Shipped **AI image generation with mask-based editing**: users paint the area to change.
 
-### Bright Vision Tech · Full-Stack Developer
-<sub>Jul 2021 – Jun 2024 · Giza, Egypt</sub>
+### Bright Vision Tech · Full-Stack Engineer <sub>(sole engineer)</sub>
+<sub>2022 – 2024 · Giza, Egypt</sub>
 
-- Built a **VR classroom** desktop app with live streaming, recording and real-time collaboration, increasing teacher efficiency by **30%**.
-- Moved the backend to GraphQL + AWS, scaling infrastructure by **40%**, with role-based access control for enterprise security.
+- Built a **VR classroom suite**: Electron + React Windows app with live streaming, recording and headset management.
+- Moved the platform to **GraphQL on AWS** (Apollo, Prisma, PostgreSQL, Redis) with JWT auth, RBAC and audit logging.
 
 <br />
 
@@ -115,7 +117,7 @@ Right now I'm at **[Turn](https://turn.me)**, building the internal platform the
     <td width="50%" valign="top">
       <a href="https://github.com/EL-Gazoly/hermes-kit"><img src="assets/projects/hermes-kit.webp" alt="Hermes Kit" /></a>
       <h3>Hermes Kit</h3>
-      A multi-agent AI controller for my computer: one chat message becomes scoped work for specialist Claude Code subagents, each task on its own git branch, behind manual approvals, a deny list and an audit log.
+      A multi-agent AI controller: one chat message becomes scoped frontend, backend, docs and review tasks, each on its own git branch, with approvals, an audit log and prompt-injection guardrails.
       <br /><br />
       <code>Hermes Agent</code> <code>Claude Code</code> <code>Python</code>
       <br /><br />
@@ -124,9 +126,9 @@ Right now I'm at **[Turn](https://turn.me)**, building the internal platform the
     <td width="50%" valign="top">
       <a href="https://daftar-prestige-glow.lovable.app"><img src="assets/projects/daftar.webp" alt="Daftar" /></a>
       <h3>Daftar</h3>
-      Multi-tenant inventory and POS platform for small multi-branch businesses that keeps working offline: about 215 endpoints and 57 data models, with offline sync and conflict resolution.
+      Inventory and POS platform (freelance). An offline-first backend for multi-branch stock, sales and cash: about 215 endpoints, offline sync, JWT roles and background workers.
       <br /><br />
-      <code>NestJS</code> <code>React</code> <code>PostgreSQL</code> <code>Redis</code> <code>Flutter</code>
+      <code>NestJS</code> <code>PostgreSQL</code> <code>Redis</code>
       <br /><br />
       <a href="https://daftar-prestige-glow.lovable.app">Marketing site ↗</a> · <a href="https://daftar-swift-sync.lovable.app">Dashboard ↗</a>
     </td>
@@ -160,10 +162,10 @@ Right now I'm at **[Turn](https://turn.me)**, building the internal platform the
 ## 🧰 Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,express,nestjs,graphql,postgres,mongodb,prisma,redis,supabase,aws,docker,githubactions,vercel,flutter,python,electron&perline=10" alt="TypeScript, React, Next.js, Tailwind CSS, Node.js, Express, NestJS, GraphQL, PostgreSQL, MongoDB, Prisma, Redis, Supabase, AWS, Docker, GitHub Actions, Vercel, Flutter, Python, Electron" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,tailwind,electron,flutter,nodejs,nestjs,graphql,prisma,postgres,mongodb,redis,aws,vercel,docker,githubactions,jest,vitest&perline=11" alt="TypeScript, JavaScript, Python, React, Next.js, Tailwind CSS, Electron, Flutter, Node.js, NestJS, GraphQL, Prisma, PostgreSQL, MongoDB, Redis, AWS, Vercel, Docker, GitHub Actions, Jest, Vitest" />
 </p>
 
-<p align="center"><sub>Also: Framer Motion · Convex · Metabase · Vitest · Sentry</sub></p>
+<p align="center"><sub>Also: SQL · REST · Convex · Shopify Admin API · LLM APIs · Sentry · Playwright</sub></p>
 
 <br />
 
@@ -171,7 +173,7 @@ Right now I'm at **[Turn](https://turn.me)**, building the internal platform the
 
 - **19th in Egypt** at Google Hash Code 2021
 - Trained junior developers and led open-source workshops
-- **B.Sc. Computer Science**, Ain Shams University (2019 – 2023)
+- **B.Sc. Computer Science**, Ain Shams University (2023)
 
 <br />
 

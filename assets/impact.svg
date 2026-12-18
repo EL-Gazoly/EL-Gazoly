@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 170" width="1280" height="170" role="img" aria-label="4+ years shipping production web apps; 30% faster loads on Next.js storefronts; 40% less time resolving bugs; 500+ orders a day after scaling nationwide">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 170" width="1280" height="170" role="img" aria-label="5+ years shipping production web apps; 47K+ orders kept stable on turnnow.me; 60% fewer where-is-my-order tickets; 70 staff using Turn Portal">
   <title>Impact</title>
   <defs>
     <linearGradient id="num" x1="0" y1="0" x2="1" y2="1">
@@ -24,13 +24,13 @@
     <line x1="960" y1="36" x2="960" y2="134"/>
   </g>
   <g text-anchor="middle">
-    <text x="160" y="92" class="n" fill="url(#num)">4+</text>
-    <text x="160" y="124" class="l">years shipping production apps</text>
-    <text x="480" y="92" class="n" fill="url(#num)">30%</text>
-    <text x="480" y="124" class="l">faster Next.js storefront loads</text>
-    <text x="800" y="92" class="n" fill="url(#num)">40%</text>
-    <text x="800" y="124" class="l">less time resolving bugs</text>
-    <text x="1120" y="92" class="n" fill="url(#num)">500+</text>
-    <text x="1120" y="124" class="l">orders a day, nationwide</text>
+    <text x="160" y="92" class="n" fill="url(#num)">5+</text>
+    <text x="160" y="124" class="l">years shipping production web apps</text>
+    <text x="480" y="92" class="n" fill="url(#num)">47K+</text>
+    <text x="480" y="124" class="l">orders kept stable on turnnow.me</text>
+    <text x="800" y="92" class="n" fill="url(#num)">60%</text>
+    <text x="800" y="124" class="l">fewer “where is my order” tickets</text>
+    <text x="1120" y="92" class="n" fill="url(#num)">70</text>
+    <text x="1120" y="124" class="l">staff using Turn Portal</text>
   </g>
 </svg>
